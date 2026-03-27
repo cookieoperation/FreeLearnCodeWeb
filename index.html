@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FreeLearnCode - Interactive Coding Academy</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">FreeLearnCode</div>
+      <nav class="nav">
+        <button data-view="home">Home</button>
+        <button data-view="catalog">Catalog</button>
+        <button data-view="paths">Learning Paths</button>
+        <button data-view="dashboard">Dashboard</button>
+        <button data-view="playground">Code Playground</button>
+        <button data-view="community">Community</button>
+      </nav>
+      <div class="user-pill">
+        <span id="streak-count">🔥 0</span>
+        <span id="xp-count">XP 0</span>
+      </div>
+    </header>
+
+    <main id="app"></main>
+
+    <template id="hero-template">
+      <section class="hero">
+        <h1>Build real coding skills for free</h1>
+        <p>
+          Inspired by modern interactive coding platforms, this app includes
+          unlimited code runs, courses, projects, quizzes, certificates, and
+          progress tracking.
+        </p>
+        <div class="hero-actions">
+          <button class="primary" data-view-jump="catalog">Browse Courses</button>
+          <button data-view-jump="playground">Run Code Now</button>
+        </div>
+      </section>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
